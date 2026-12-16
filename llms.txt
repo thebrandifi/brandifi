@@ -15,7 +15,7 @@
 
 ## Key pages
 - [Our work](https://thebrandifi.com/work/)
-- [Pricing in Ghana cedis](https://thebrandifi.com/pricing/)
+- [Packages and pricing (Ghana cedis and US dollars)](https://thebrandifi.com/pricing/)
 - [About BrandiFi](https://thebrandifi.com/about/)
 - [Blog](https://thebrandifi.com/blog/)
 - [Contact](https://thebrandifi.com/contact/)
